@@ -13,7 +13,7 @@ I'm creating a Tableau Dashboard where I analysis complete Dataset about Amazon 
 Sales management has gained importance to meet increasing competition and the need for improved methods of distribution to reduce cost and to increase profits. Sales management today is the most important function in a commercial and business enterprise.
 
 ## Dataset
-The dataset used in this project is sourced from [here](https://drive.google.com/drive/folders/18L6HJawihBAALwjb8m_6UjNfnlCIFI62). It comprises a comprehensive collection of information related to Amazon Sales.
+The dataset used in this project is sourced from [here](https://drive.google.com/file/d/1muFpBkV3fLyfXB568AxKVfKn1-ooIL0t/view?usp=sharing). It comprises a comprehensive collection of information related to Amazon Sales.
 
 ## Manupulation  
 ETL with Excel sheets to extract , transform and load the Amazon dataset ensuring clean and ready to analyze Data.
